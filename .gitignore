@@ -1,6 +1,6 @@
 .idea
 /vendor
-/images
+#/images
 parser.log
 parser_error.log
 composer.lock
