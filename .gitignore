@@ -1,0 +1,7 @@
+.idea
+/vendor
+/images
+parser.log
+parser_error.log
+composer.lock
+.env

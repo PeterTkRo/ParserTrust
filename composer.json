@@ -1,0 +1,11 @@
+{
+    "require": {
+        "php": "^8.3",
+        "ext-curl": "*",
+        "ext-intl": "*",
+        "illuminate/database": "^12.30",
+        "symfony/dom-crawler": "^7.3",
+        "symfony/css-selector": "^7.3",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
